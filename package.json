@@ -1,0 +1,16 @@
+{
+  "name": "skillbridge-india",
+  "version": "1.0.0",
+  "description": "AI-powered skill verification and local service matching for workers in India",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:ai": "cd ai_service && .\\venv\\Scripts\\python -m uvicorn main:app --reload --port 8000",
+    "dev": "npx concurrently \"npm run start:backend\" \"npm run start:frontend\" \"npm run start:ai\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
